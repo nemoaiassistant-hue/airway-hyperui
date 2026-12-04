@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airway Clinic — Airway Dentistry · HyperUI sample</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{cream:'#faf7f2',pine:'#103b3a',pinelight:'#1c5a58',sand:'#ece4d8',ink:'#1a1a1a'},fontFamily:{serif:['Fraunces','serif'],sans:['Inter','sans-serif']}}}}
+</script>
+<style>html{scroll-behavior:smooth}.fade{animation:fade .9s ease both}@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}</style>
+</head>
+<body class="bg-cream text-ink font-sans antialiased">
+
+<!-- nav -->
+<header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+  <div class="flex items-center gap-2">
+    <div class="w-8 h-8 rounded-full bg-pine flex items-center justify-center text-cream font-serif text-lg">A</div>
+    <span class="font-serif text-xl tracking-tight">Airway Clinic</span>
+  </div>
+  <nav class="hidden md:flex gap-8 text-sm text-ink/70">
+    <a href="#approach" class="hover:text-pine">Approach</a>
+    <a href="#care" class="hover:text-pine">Care</a>
+    <a href="#team" class="hover:text-pine">Team</a>
+    <a href="#pricing" class="hover:text-pine">Pricing</a>
+  </nav>
+  <a href="#contact" class="text-sm bg-pine text-cream px-5 py-2.5 rounded-full hover:bg-pinelight transition">Book a consultation</a>
+</header>
+
+<!-- hero: asymmetric editorial -->
+<section class="max-w-6xl mx-auto px-6 pt-12 pb-20 grid md:grid-cols-12 gap-10 items-end fade">
+  <div class="md:col-span-7">
+    <p class="text-xs uppercase tracking-[0.25em] text-pine/70 mb-6">Airway dentistry · Sweden</p>
+    <h1 class="font-serif text-5xl md:text-7xl leading-[1.02] tracking-tight font-light">Breathing well<br>starts <em class="text-pine">here.</em></h1>
+    <p class="mt-8 text-lg text-ink/70 max-w-md leading-relaxed">We look beyond the teeth. Airway Clinic treats the root causes of poor breathing, sleep and facial development — for children and adults.</p>
+    <div class="mt-10 flex flex-wrap gap-4">
+      <a href="#contact" class="bg-pine text-cream px-7 py-3.5 rounded-full hover:bg-pinelight transition">Start with an assessment</a>
+      <a href="#approach" class="px-7 py-3.5 rounded-full border border-pine/30 text-pine hover:bg-sand transition">Our approach</a>
+    </div>
+  </div>
+  <div class="md:col-span-5">
+    <div class="aspect-[4/5] rounded-3xl bg-gradient-to-br from-pine to-pinelight relative overflow-hidden">
+      <div class="absolute inset-0 opacity-20" style="background-image:radial-gradient(circle at 30% 30%, #fff 0, transparent 40%)"></div>
+      <div class="absolute bottom-6 left-6 right-6 text-cream">
+        <p class="font-serif text-2xl leading-snug">"The airway is the foundation of health."</p>
+        <p class="mt-3 text-sm text-cream/70">Dr. Sia Hakimmaani · Lead Clinician</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- marquee strip -->
+<div class="bg-pine text-cream/90 py-4 overflow-hidden">
+  <div class="max-w-6xl mx-auto px-6 flex flex-wrap gap-x-10 gap-y-2 text-sm justify-center">
+    <span>Growth Guidance</span><span class="text-cream/40">·</span><span>Myofunctional Therapy</span><span class="text-cream/40">·</span><span>Airway & Sleep</span><span class="text-cream/40">·</span><span>ALF</span><span class="text-cream/40">·</span><span>JFO</span><span class="text-cream/40">·</span><span>TMJ</span>
+  </div>
+</div>
+
+<!-- approach -->
+<section id="approach" class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-12 gap-12">
+  <div class="md:col-span-4">
+    <p class="text-xs uppercase tracking-[0.25em] text-pine/70 mb-4">01 — Approach</p>
+    <h2 class="font-serif text-4xl font-light leading-tight">Root cause,<br>not symptoms.</h2>
+  </div>
+  <div class="md:col-span-8 text-lg text-ink/70 leading-relaxed space-y-6">
+    <p>Snoring, mouth breathing, restless sleep and crowded teeth are often connected. Instead of treating each in isolation, we assess how the airway, jaw and breathing patterns work together.</p>
+    <p>Our care combines orthodontic growth guidance with myofunctional therapy — retraining the muscles of the mouth and face so results last a lifetime.</p>
+  </div>
+</section>
+
+<!-- care cards -->
+<section id="care" class="bg-sand/60 py-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <p class="text-xs uppercase tracking-[0.25em] text-pine/70 mb-4">02 — Care</p>
+    <h2 class="font-serif text-4xl font-light mb-14">What we treat</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-cream rounded-2xl p-8 border border-sand"><div class="font-serif text-3xl text-pine mb-4">01</div><h3 class="font-serif text-xl mb-2">Growth Guidance</h3><p class="text-ink/60 text-sm leading-relaxed">Early intervention to guide jaw and facial development in children.</p></div>
+      <div class="bg-cream rounded-2xl p-8 border border-sand"><div class="font-serif text-3xl text-pine mb-4">02</div><h3 class="font-serif text-xl mb-2">Myofunctional Therapy</h3><p class="text-ink/60 text-sm leading-relaxed">Retraining breathing, tongue posture and swallow patterns.</p></div>
+      <div class="bg-cream rounded-2xl p-8 border border-sand"><div class="font-serif text-3xl text-pine mb-4">03</div><h3 class="font-serif text-xl mb-2">Airway & Sleep</h3><p class="text-ink/60 text-sm leading-relaxed">Optimising breathing and sleep quality for all ages.</p></div>
+      <div class="bg-cream rounded-2xl p-8 border border-sand"><div class="font-serif text-3xl text-pine mb-4">04</div><h3 class="font-serif text-xl mb-2">ALF Therapy</h3><p class="text-ink/60 text-sm leading-relaxed">Advanced lightwire functionals for gentle cranial alignment.</p></div>
+      <div class="bg-cream rounded-2xl p-8 border border-sand"><div class="font-serif text-3xl text-pine mb-4">05</div><h3 class="font-serif text-xl mb-2">JFO</h3><p class="text-ink/60 text-sm leading-relaxed">Jaw function orthopedics to restore balanced movement.</p></div>
+      <div class="bg-cream rounded-2xl p-8 border border-sand"><div class="font-serif text-3xl text-pine mb-4">06</div><h3 class="font-serif text-xl mb-2">TMJ Care</h3><p class="text-ink/60 text-sm leading-relaxed">Relief for jaw joint tension, clicking and pain.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- team -->
+<section id="team" class="max-w-6xl mx-auto px-6 py-24">
+  <p class="text-xs uppercase tracking-[0.25em] text-pine/70 mb-4">03 — Team</p>
+  <h2 class="font-serif text-4xl font-light mb-14">The people behind your care</h2>
+  <div class="grid md:grid-cols-2 gap-8">
+    <div class="flex gap-6 items-start"><div class="w-20 h-20 rounded-2xl bg-pine text-cream font-serif text-2xl flex items-center justify-center shrink-0">SH</div><div><h3 class="font-serif text-2xl">Dr. Sia Hakimmaani</h3><p class="text-pine text-sm mb-2">Lead Clinician</p><p class="text-ink/60 text-sm leading-relaxed">Airway-focused dentist leading every treatment plan with a whole-body view of health.</p></div></div>
+    <div class="flex gap-6 items-start"><div class="w-20 h-20 rounded-2xl bg-pinelight text-cream font-serif text-2xl flex items-center justify-center shrink-0">JG</div><div><h3 class="font-serif text-2xl">Jessica Gorlee</h3><p class="text-pine text-sm mb-2">OMFT Therapist</p><p class="text-ink/60 text-sm leading-relaxed">Orofacial myofunctional therapist guiding patients through lasting muscle retraining.</p></div></div>
+  </div>
+</section>
+
+<!-- pricing -->
+<section id="pricing" class="bg-pine text-cream py-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <p class="text-xs uppercase tracking-[0.25em] text-cream/60 mb-4">04 — Pricing</p>
+    <h2 class="font-serif text-4xl font-light mb-14">Myofunctional therapy programmes</h2>
+    <div class="grid md:grid-cols-2 gap-6 max-w-3xl">
+      <div class="rounded-2xl border border-cream/20 p-8"><p class="text-cream/60 text-sm mb-2">Child programme</p><p class="font-serif text-5xl">25,000 <span class="text-xl">SEK</span></p><p class="mt-4 text-cream/70 text-sm">Guided therapy for growing patients, with parent support.</p></div>
+      <div class="rounded-2xl bg-cream text-ink p-8"><p class="text-pine text-sm mb-2">Adult programme</p><p class="font-serif text-5xl text-pine">35,000 <span class="text-xl">SEK</span></p><p class="mt-4 text-ink/60 text-sm">Comprehensive retraining for lasting breathing and sleep improvements.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- contact -->
+<section id="contact" class="max-w-6xl mx-auto px-6 py-24 text-center">
+  <h2 class="font-serif text-4xl md:text-5xl font-light max-w-2xl mx-auto leading-tight">Ready to breathe easier?</h2>
+  <p class="mt-6 text-ink/60 max-w-md mx-auto">Begin with a consultation. We'll assess your airway and map a personalised plan.</p>
+  <a href="https://airwayclinic.se" class="inline-block mt-10 bg-pine text-cream px-9 py-4 rounded-full hover:bg-pinelight transition">Book at airwayclinic.se</a>
+</section>
+
+<footer class="border-t border-sand py-10 text-center text-sm text-ink/50">
+  <p>Airway Clinic · airwayclinic.se · Airway dentistry, Sweden</p>
+  <p class="mt-2">Design sample by Cloud Hak · HyperUI / Tailwind</p>
+</footer>
+</body>
+</html>
